@@ -15,9 +15,29 @@ You will receive a response with the following params:
 
 ```json
 {
-  "success":true,
-  "query":"431940",
-  "scheme":"VISA"
-  // TODO: Finish this
+  "success": true,
+  "query": "431940",
+  "scheme": "VISA",
+  "number": {
+    "length": "",
+    "prefix": "431940"
+  },
+  "type": "DEBIT",
+  "brand": "",
+  "prepaid": false,
+  "bank": {
+    "name": "BANK OF IRELAND",
+    "logo": "",
+    "url": "www.bankofireland.com",
+    "city": "Dublin",
+    "phone": "www.bankofireland.com"
+  },
+  "country": {
+    "alpha2": "IE",
+    "name": "Ireland",
+    "numeric": "372",
+    "latitude": "53",
+    "longitude": "-8"
+  }
 }
 ```
