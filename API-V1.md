@@ -9,7 +9,7 @@ Send an ajax request to: `iinlist.greendevilapps.com/api/v1/{bin}` (where `{bin}
 
 For example:
 
-Ajax: `iinlist.greendevilapps.com/api/v1/431940`
+Ajax: `http://iinlist.greendevilapps.com/api/v1/431940`
 
 You will receive a response with the following params:
 
