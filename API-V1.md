@@ -1,11 +1,13 @@
-This is a simple api service and only works with one right currently.
+This is a simple api service.
 
-__Note__: This is just a hobby of mine so the server does go into sleep mode as I don't have the funds to keep the server up and running 24 hours a day. If you experience slow response times, this may be the cause.
+__Note__: This is just a hobby of mine so the server does go into sleep mode as I don't have the funds to keep the server up and running 24 hours a day. If you experience slow response times, this may be the cause. 
+
+Donations are always welcome! Please follow the steps found [here](https://github.com/greendevilapps/iinlist/wiki/Donations).
 
 
 ## Request info about an IIN/BIN number
 
-Send an ajax request to: `iinlist.greendevilapps.com/api/v1/{bin}` (where `{bin}` is the IIN/BIN you are looking up)
+Send an ajax request to: `http://iinlist.greendevilapps.com/api/v1/{bin}` (where `{bin}` is the IIN/BIN you are looking up)
 
 For example:
 
