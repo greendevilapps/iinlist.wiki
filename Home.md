@@ -1,3 +1,5 @@
 Welcome to the IIN / BIN list wiki!
 
-Please use the menu to the right to move about this wiki -->
+This is a fork of [binlist/data](https://github.com/binlist/data). They have been silent for over a year, but they are [working on a full replacement soon](https://github.com/binlist/data/issues/139#issuecomment-283496543).
+
+[Docs for V1 API](https://github.com/greendevilapps/iinlist/wiki/API-V1)
